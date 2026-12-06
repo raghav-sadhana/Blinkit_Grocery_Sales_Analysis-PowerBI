@@ -1,7 +1,7 @@
 # BlinkIT Grocery Sales Analysis (Power BI Project)
 
 ## Overview
-This project analyzes BlinkIT grocery sales data using **Power BI** to uncover business insights such as sales by fat content, item type, outlet type, outlet size and location. The project covers data cleaning in Power Query, DAX measures for the key KPIs, and an interactive dashboard with a Select Metric parameter that switches the charts between measures.
+This project analyzes BlinkIT grocery sales data using **Power BI** to uncover business insights such as sales by fat content, item type, outlet size and location. The project covers data cleaning in Power Query, DAX measures for the key KPIs, and an interactive dashboard with a Select Metric parameter that switches the charts between measures.
 
 ![Dashboard](Dashboard.png)
 
