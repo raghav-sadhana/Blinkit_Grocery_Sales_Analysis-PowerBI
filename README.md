@@ -65,11 +65,10 @@ Average_Rating = AVERAGE( 'BlinkIT Grocery Data'[Rating] )
 - **Select Metric parameter:** switches the fat content, item type and outlet type charts between the four measures
 - **Sales by Fat Content** (pie chart)
 - **Sales by Item Type** (bar chart)
-- **Sales by Outlet Location** (clustered column, split by fat content)
-- **Sales by Outlet Establishment Year** (column chart)
+- **Sales by Outlet Location** (clustered bar chart, split by fat content)
+- **Outlet Establishment Trend** (line chart)
 - **Sales by Outlet Size** (bar chart)
-- **Sales by Outlet Location** (bar chart and donut)
-- **All Metrics by Outlet Type** (matrix with all four measures)
+- **All Metrics by Outlet Type** (table with Outlet Type, Total Sales, Average Sales, Number of Items and Average Rating)
 
 ## Assumptions
 - **Number of items** counts distinct Item Identifiers, so an item sold at several outlets is counted once.
