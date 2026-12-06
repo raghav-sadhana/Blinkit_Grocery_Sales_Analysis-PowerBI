@@ -62,7 +62,7 @@ Average_Rating = AVERAGE( 'BlinkIT Grocery Data'[Rating] )
 
 ### 3. Dashboard Design
 - **KPI cards:** Total Sales, Average Sales, Number of Items and Average Rating
-- **Select Metric parameter:** switches the fat content, item type and outlet type charts between the four measures
+- **Select Metric parameter:** switches the fat content, item type, outlet location and outlet size charts between the four measures
 - **Sales by Fat Content** (pie chart)
 - **Sales by Item Type** (bar chart)
 - **Sales by Outlet Location** (clustered bar chart, split by fat content)
